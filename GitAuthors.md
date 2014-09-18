@@ -29,7 +29,7 @@ Van allemaal een e-mailadres en, indien aanwezig, GitHub login.
 * Oblosys = Oblosys <martijn@oblomov.com>
 * han_joosten = hanjoosten <Han.Joosten@ordina.nl>
 * oblosys = Oblosys <martijn@oblomov.com>
-* sjcjoosten = sjcjoosten <bas.joosten@ou.nl>
+* sjcjoosten = sjcjoosten <sjcjoosten@gmail.com>
 * stefjoosten = stefjoosten <stef.joosten@ou.nl>
 
 ### Prototype:
@@ -37,4 +37,4 @@ Van allemaal een e-mailadres en, indien aanwezig, GitHub login.
 * MartijnS = Oblosys <martijn@oblomov.com>
 * hanj = hanjoosten <Han.Joosten@ordina.nl>
 * VisualSVN Server = hanjoosten <Han.Joosten@ordina.nl>
-* basj = sjcjoosten <bas.joosten@ou.nl>
+* basj = sjcjoosten <sjcjoosten@gmail.com>
