@@ -13,6 +13,7 @@
       Alles default
       
     Install SourceTree:
+    http://www.sourcetreeapp.com
       No global ignore, verder alles default
       
     
