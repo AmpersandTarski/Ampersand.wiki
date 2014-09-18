@@ -1,10 +1,26 @@
 Huidige svn authors, te verkrijgen met
+
     svn log -q | awk -F '|' '/^r/ {sub("^ ", "", $2); sub(" $", "", $2); print $2" = "$2" <"$2">"}' | sort -u
 in de root van de respectievelijke svn working copies.
 
-### Ampersand:
-* _gmi001 = gmi001 <gmi001>_
+Van allemaal een e-mailadres en, indien aanwezig, GitHub login.
 
+### Ampersand:
+* _gmi001 = gmi001 <gmi001@mail.com>_
+
+### Prototype:
+* _EduW = EduW <EduW@mail.com>_
+* _FerlonI = FerlonI <FerlonI@mail.com>_
+* _JohanH = JohanH <JohanH@mail.com>_
+* _LeonC = LeonC <LeonC@mail.com>_
+* _MichielS = MichielS <MichielS@mail.com>_
+* _RichardtM = RichardtM <RichardtM@mail.com>_
+* _RieksJ = RieksJ <RieksJ@mail.com>_
+* _StefanH = StefanH <StefanH@mail.com>_
+* _bhr = bhr <bhr@mail.com>_
+* _gmi = gmi <gmi@mail.com>_
+
+### Ampersand:
 * Han_Joosten = hanjoosten <Han.Joosten@ordina.nl>
 * Oblosys = Oblosys <martijn@oblomov.com>
 * han_joosten = han_joosten <Han.Joosten@ordina.nl>
@@ -13,17 +29,6 @@ in de root van de respectievelijke svn working copies.
 * stefjoosten = stefjoosten <stef.joosten@ou.nl>
 
 ### Prototype:
-* _EduW = EduW <EduW>_
-* _FerlonI = FerlonI <FerlonI>_
-* _JohanH = JohanH <JohanH>_
-* _LeonC = LeonC <LeonC>_
-* _MichielS = MichielS <MichielS>_
-* _RichardtM = RichardtM <RichardtM>_
-* _RieksJ = RieksJ <RieksJ>_
-* _StefanH = StefanH <StefanH>_
-* _bhr = bhr <bhr>_
-* _gmi = gmi <gmi>_
-
 * sjo = stefjoosten <stef.joosten@ou.nl>
 * MartijnS = Oblosys <martijn@oblomov.com>
 * hanj = hanjoosten <Han.Joosten@ordina.nl>
