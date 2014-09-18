@@ -1,1 +1,1 @@
-Welcome to the Ampersand wiki!
+* Overzicht van huidige [Git Authors](GitAuthors)
