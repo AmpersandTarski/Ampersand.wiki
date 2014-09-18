@@ -1,58 +1,58 @@
-Github account aanmaken op https://www.github.com
-En mij username laten weten
-
-Install Git for Windows:
-http://msysgit.github.io/
-Alles default:
-  Command line only from gitBash
-  Checkout as Windows cr/lf, commit unix lf
-
-Install TortoiseGit:
-https://code.google.com/p/tortoisegit/wiki/Download
-  Alles default
-  
-Install SourceTree:
-  No global ignore, verder alles default
-  
-
-Start / All programs / Git / Git GUI: 
-  Help / Show SSH Key
-  Press Generate Key
-  Copy To Clipboard en mailen naar martijn@oblomov.com 
-    Ik zorg ervoor dat je met je key op sentinel en je eigen account kan inloggen op sentinel.tarski.nl
-  Op https://www.github.com naar Settings (tandwieltje rechtsboven) / SSH keys:
-  Druk op "Add SSH Key"
-   Title: beschrijving van de machine waarop je nu werkt (Bv. "Windows Laptop Stef")
-   Key: Ctrl-V 
-  Druk op "Add Key"
-  
-Pin Git Bash to Start menu
-
-
-
-Checkout Ampersand:
-Standaard is een directory "git" in je home directory te gebruiken voor alle repositories
-
-Makkelijkst met SourceTree, gewoon selecteren bij opstarten, wel even goede directory selecteren.
-
-Ook makkelijk met Git Bash:
- cd git
- git clone git@github.com:Oblosys/Ampersand.git
- 
-Tortoise Git:
-  Eerste keer eerst ssh instellen: Start / All Programs / TortoiseGit / Network:
-    Bij "SSH Client" invullen:   C:\Program Files (x86)\Git\bin\ssh.exe
+    Github account aanmaken op https://www.github.com
+    En mij username laten weten
     
-  Uitchecken vanuit Explorer context menu in directory git: Git Clone
-    URL: git@github.com:Oblosys/Ampersand.git
-    Druk op OK
+    Install Git for Windows:
+    http://msysgit.github.io/
+    Alles default:
+      Command line only from gitBash
+      Checkout as Windows cr/lf, commit unix lf
     
-
-Sentinel:
-
-Als jouw key geinstalleerd is op sentinel.tarski.nl, kun je inloggen met
-    ssh sentinel@sentinel.tarski.nl
-    ssh USERNAME@sentinel.tarski.nl
+    Install TortoiseGit:
+    https://code.google.com/p/tortoisegit/wiki/Download
+      Alles default
+      
+    Install SourceTree:
+      No global ignore, verder alles default
+      
     
-Zodra alle users hun key geinstalleerd hebben kan password verificatie uit voor sentinel.tarski.nl zodat die een stuk veiliger wordt.
+    Start / All programs / Git / Git GUI: 
+      Help / Show SSH Key
+      Press Generate Key
+      Copy To Clipboard en mailen naar martijn@oblomov.com 
+        Ik zorg ervoor dat je met je key op sentinel en je eigen account kan inloggen op sentinel.tarski.nl
+      Op https://www.github.com naar Settings (tandwieltje rechtsboven) / SSH keys:
+      Druk op "Add SSH Key"
+       Title: beschrijving van de machine waarop je nu werkt (Bv. "Windows Laptop Stef")
+       Key: Ctrl-V 
+      Druk op "Add Key"
+      
+    Pin Git Bash to Start menu
     
+    
+    
+    Checkout Ampersand:
+    Standaard is een directory "git" in je home directory te gebruiken voor alle repositories
+    
+    Makkelijkst met SourceTree, gewoon selecteren bij opstarten, wel even goede directory selecteren.
+    
+    Ook makkelijk met Git Bash:
+     cd git
+     git clone git@github.com:Oblosys/Ampersand.git
+     
+    Tortoise Git:
+      Eerste keer eerst ssh instellen: Start / All Programs / TortoiseGit / Network:
+        Bij "SSH Client" invullen:   C:\Program Files (x86)\Git\bin\ssh.exe
+        
+      Uitchecken vanuit Explorer context menu in directory git: Git Clone
+        URL: git@github.com:Oblosys/Ampersand.git
+        Druk op OK
+        
+    
+    Sentinel:
+    
+    Als jouw key geinstalleerd is op sentinel.tarski.nl, kun je inloggen met
+        ssh sentinel@sentinel.tarski.nl
+        ssh USERNAME@sentinel.tarski.nl
+        
+    Zodra alle users hun key geinstalleerd hebben kan password verificatie uit voor sentinel.tarski.nl zodat die een stuk veiliger wordt.
+        
