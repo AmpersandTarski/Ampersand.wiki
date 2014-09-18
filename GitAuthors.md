@@ -5,6 +5,8 @@ in de root van de respectievelijke svn working copies.
 
 Van allemaal een e-mailadres en, indien aanwezig, GitHub login.
 
+## Nog nodig
+
 ### Ampersand:
 * _gmi001 = gmi001 <gmi001@mail.com>_
 
@@ -19,6 +21,8 @@ Van allemaal een e-mailadres en, indien aanwezig, GitHub login.
 * _StefanH = StefanH <StefanH@mail.com>_
 * _bhr = bhr <bhr@mail.com>_
 * _gmi = gmi <gmi@mail.com>_
+
+## Al bekend
 
 ### Ampersand:
 * Han_Joosten = hanjoosten <Han.Joosten@ordina.nl>
