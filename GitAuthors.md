@@ -8,28 +8,28 @@ Van allemaal een e-mailadres en, indien aanwezig, GitHub login.
 ## Nog nodig
 
 ### Ampersand:
-* _gmi001 = gmi001 <gmi001@mail.com>_
+* _gmi001 = gmi001 <gerard.michels@ou.nl>_
 
 ### Prototype:
-* _EduW = EduW <EduW@mail.com>_
-* _FerlonI = FerlonI <FerlonI@mail.com>_
-* _JohanH = JohanH <JohanH@mail.com>_
-* _LeonC = LeonC <LeonC@mail.com>_
-* _MichielS = MichielS <MichielS@mail.com>_
-* _RichardtM = RichardtM <RichardtM@mail.com>_
-* _RieksJ = RieksJ <RieksJ@mail.com>_
-* _StefanH = StefanH <StefanH@mail.com>_
-* _bhr = bhr <bhr@mail.com>_
-* _gmi = gmi <gmi@mail.com>_
+* _EduW = EduW <edu.walter@ordina.nl>_
+* _FerlonI = FerlonI <Ferlon.Illes@ordina.nl>_
+* _JohanH = JohanH <Johan.Heuvelman@ordina.nl>_
+* _LeonC = LeonC <L.Chevalking@mitopics.nl>_
+* _MichielS = MichielS <Michiel.Stornebrink@tno.nl>_
+* _RichardtM = RichardtM <Richard.ter.Mors@ordina.nl>_
+* _RieksJ = RieksJ <Rieks.Joosten@tno.nl>_
+* _StefanH = StefanH <Stefan.Herschbach@ordina.nl>_
+* _bhr = bhr <bastiaan.heeren@ou.nl>_
+* _gmi = gmi <gerard.michels@ou.nl>_
 
 ## Al bekend
 
     stefjoosten      = stefjoosten <stef.joosten@ou.nl>
     sjo              = stefjoosten <stef.joosten@ou.nl>
-    Han_Joosten      = hanjoosten <han.joosten.han@gmail.com>
-    han_joosten      = hanjoosten <han.joosten.han@gmail.com>
-    hanj             = hanjoosten <han.joosten.han@gmail.com>
-    VisualSVN Server = hanjoosten <han.joosten.han@gmail.com>
+    Han_Joosten      = hanjoosten <han.joosten@ordina.nl>
+    han_joosten      = hanjoosten <han.joosten@ordina.nl>
+    hanj             = hanjoosten <han.joosten@ordina.nl>
+    VisualSVN Server = hanjoosten <han.joosten@ordina.nl>
     Oblosys          = Oblosys <martijn@oblomov.com>
     oblosys          = Oblosys <martijn@oblomov.com>
     MartijnS         = Oblosys <martijn@oblomov.com>
