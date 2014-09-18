@@ -15,6 +15,7 @@
     Install SourceTree:
     http://www.sourcetreeapp.com
       No global ignore, verder alles default
+      Bij Add an account, selecteer GitHub en vul inloggegevens in
       
     
     Start / All programs / Git / Git GUI: 
