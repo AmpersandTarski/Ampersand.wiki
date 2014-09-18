@@ -20,9 +20,10 @@
     Start / All programs / Git / Git GUI: 
       Help / Show SSH Key
       Press Generate Key
+      Key kan beveiligd worden met een passphrase, maar dat is niet strikt noodzakelijk, zolang je de bijbehorende private key niet in handen van anderen laat komen (staat in $home/.ssh/id_rsa). Bij gebruik van een passphrase moet je die wel af en toe intikken.
       Copy To Clipboard en mailen naar martijn@oblomov.com 
         Ik zorg ervoor dat je met je key op sentinel en je eigen account kan inloggen op sentinel.tarski.nl
-      Op https://www.github.com naar Settings (tandwieltje rechtsboven) / SSH keys:
+      Op https://www.github.com (jouw persoonlijke pagina) naar Settings (tandwieltje rechtsboven) / SSH keys:
       Druk op "Add SSH Key"
        Title: beschrijving van de machine waarop je nu werkt (Bv. "Windows Laptop Stef")
        Key: Ctrl-V 
