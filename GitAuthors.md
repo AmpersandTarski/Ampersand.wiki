@@ -27,7 +27,7 @@ Van allemaal een e-mailadres en, indien aanwezig, GitHub login.
 ### Ampersand:
 * Han_Joosten = hanjoosten <Han.Joosten@ordina.nl>
 * Oblosys = Oblosys <martijn@oblomov.com>
-* han_joosten = han_joosten <Han.Joosten@ordina.nl>
+* han_joosten = hanjoosten <Han.Joosten@ordina.nl>
 * oblosys = Oblosys <martijn@oblomov.com>
 * sjcjoosten = sjcjoosten <bas.joosten@ou.nl>
 * stefjoosten = stefjoosten <stef.joosten@ou.nl>
