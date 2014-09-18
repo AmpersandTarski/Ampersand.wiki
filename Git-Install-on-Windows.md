@@ -3,7 +3,8 @@
     
     Install Git for Windows:
     http://msysgit.github.io/
-    Alles default:
+    Alles default, behalve:
+      1e scherm "gitBash here" aanvinken
       Command line only from gitBash
       Checkout as Windows cr/lf, commit unix lf
     
