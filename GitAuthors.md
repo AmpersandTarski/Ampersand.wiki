@@ -24,17 +24,16 @@ Van allemaal een e-mailadres en, indien aanwezig, GitHub login.
 
 ## Al bekend
 
-### Ampersand:
-* Han_Joosten = hanjoosten <Han.Joosten@ordina.nl>
-* Oblosys = Oblosys <martijn@oblomov.com>
-* han_joosten = hanjoosten <Han.Joosten@ordina.nl>
-* oblosys = Oblosys <martijn@oblomov.com>
-* sjcjoosten = sjcjoosten <sjcjoosten@gmail.com>
-* stefjoosten = stefjoosten <stef.joosten@ou.nl>
-
-### Prototype:
-* sjo = stefjoosten <stef.joosten@ou.nl>
-* MartijnS = Oblosys <martijn@oblomov.com>
-* hanj = hanjoosten <Han.Joosten@ordina.nl>
-* VisualSVN Server = hanjoosten <Han.Joosten@ordina.nl>
-* basj = sjcjoosten <sjcjoosten@gmail.com>
+    stefjoosten      = stefjoosten <stef.joosten@ou.nl>
+    sjo              = stefjoosten <stef.joosten@ou.nl>
+    Han_Joosten      = hanjoosten <han.joosten.han@gmail.com>
+    han_joosten      = hanjoosten <han.joosten.han@gmail.com>
+    hanj             = hanjoosten <han.joosten.han@gmail.com>
+    VisualSVN Server = hanjoosten <han.joosten.han@gmail.com>
+    Oblosys          = Oblosys <martijn@oblomov.com>
+    oblosys          = Oblosys <martijn@oblomov.com>
+    MartijnS         = Oblosys <martijn@oblomov.com>
+    sjcjoosten       = sjcjoosten <sjcjoosten@gmail.com>
+    basj             = sjcjoosten <sjcjoosten@gmail.com>
+    bhr              = BastiaanHeeren <Bastiaan.Heeren@ou.nl>
+    LeonC            = Leon Chevalking <leonchevalking@gmail.com>
