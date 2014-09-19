@@ -8,13 +8,13 @@ in de root van de respectievelijke svn working copies.
 
     stefjoosten      = Stef Joosten <stef.joosten@ou.nl>
     sjo              = Stef Joosten <stef.joosten@ou.nl>
-    Han_Joosten      = Han Joosten <han.joosten@ordina.nl>
-    han_joosten      = Han Joosten <han.joosten@ordina.nl>
-    hanj             = Han Joosten <han.joosten@ordina.nl>
-    VisualSVN Server = Han Joosten <han.joosten@ordina.nl>
-    Oblosys          = Oblosys <martijn@oblomov.com>
-    oblosys          = Oblosys <martijn@oblomov.com>
-    MartijnS         = Oblosys <martijn@oblomov.com>
+    Han_Joosten      = Han Joosten <han.joosten.han@gmail.com>
+    han_joosten      = Han Joosten <han.joosten.han@gmail.com>
+    hanj             = Han Joosten <han.joosten.han@gmail.com>
+    VisualSVN Server = Han Joosten <han.joosten.han@gmail.com>
+    Oblosys          = Martijn Schrage <martijn@oblomov.com>
+    oblosys          = Martijn Schrage <martijn@oblomov.com>
+    MartijnS         = Martijn Schrage <martijn@oblomov.com>
     sjcjoosten       = Sebastiaan Joosten <sjcjoosten@gmail.com>
     basj             = Sebastiaan Joosten <sjcjoosten@gmail.com>
     FerlonI          = Ferlon Illes <Ferlon.Illes@ordina.nl>
