@@ -19,7 +19,7 @@
       
     Install KDiff3:
     http://sourceforge.net/projects/kdiff3/files/kdiff3/
-    To select KDiff3 in SourceTree, go to SourceTree / Options / Diff and select KDiff3 for External Diff Tool and Merge Tool.
+    To select KDiff3 in SourceTree, go to SourceTree / Tools / Options / Diff and select KDiff3 for External Diff Tool and Merge Tool.
     
     Start / All programs / Git / Git GUI: 
       Help / Show SSH Key
