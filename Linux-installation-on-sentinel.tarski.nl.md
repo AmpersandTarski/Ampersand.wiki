@@ -1,4 +1,4 @@
-Old ubuntu install log. This was constructed over a period of 4 years, so there might be small inconsistencies, but it will be a good guide if we need to reinstall sentinel.tarski.nl.
+Old ubuntu install log. This was constructed over a period of 4 years, so there might be some small inconsistencies, but it will be a good guide if we need to reinstall sentinel.tarski.nl.
 
 #### Add sentinel user
 Open Terminal add new user and (in second step) give that user admin rights
