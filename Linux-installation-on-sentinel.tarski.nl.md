@@ -3,14 +3,14 @@ Old ubuntu install log. This was constructed over a period of 4 years, so there 
 Open Terminal
 add new user and (in second step) give that user admin rights
 
-   sudo adduser <user>
-   sudo adduser <user> admin
+    sudo adduser sentinel
+    sudo adduser sentinel admin
 
 
-sudo apt-get update
-           (blijf heel lang op 0% hangen, maar is na 2 minuten wel ineens klaar)
+    sudo apt-get update
+           (gets stuck on 0%, and suddenly finishes after a couple of minutes)
  
- sudo apt-get install openssh-server
+     sudo apt-get install openssh-server
  
 
 ssh-keygen -t rsa
