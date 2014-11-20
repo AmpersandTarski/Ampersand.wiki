@@ -120,11 +120,12 @@ Add crontab entries for runSentinel with ```crontab -e```:
     # for testing, every two minutes
     #*/2 * * * * $HOME/git/sentinel/scripts/crontabRunSentinel
 
-````sudo visudo```` and add these lines:
+Allow apache to run sentinel scripts as user ```sentinel```: execute ````sudo visudo```` and add these lines:
 
-    # allow apache to run php as root
-    www-data ALL=NOPASSWD: ALL
-
+    # allow apache to execute the following scripts as user sentinel
+    www-data ALL=(sentinel) NOPASSWD: /home/sentinel/git/sentinel/scripts/phpKillAndRunSentinel
+    www-data ALL=(sentinel) NOPASSWD: /home/sentinel/git/sentinel/scripts/phpFetchAllRepos
+    www-data ALL=(sentinel) NOPASSWD: /home/sentinel/git/sentinel/scripts/phpCompileSentinel
 
 ```sudo nano /var/www/.htaccess``` and enter:
 
