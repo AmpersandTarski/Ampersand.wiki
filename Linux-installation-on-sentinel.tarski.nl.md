@@ -44,8 +44,22 @@ Allow empty password for mysql:  (_probably no longer necessary now we have pass
 
 ```sudo /etc/init.d/apache2 restart```
 
-check http://sentinel.tarski.nl/phpmyadmin/
+Check http://sentinel.tarski.nl/phpmyadmin/
 
+#### Git
+    git config --global user.name "Ampersand Sentinel"
+    git config --global user.email stef.joosten@ou.nl
+
+    mkdir ~/git
+    cd ~/git
+    git clone git@github.com:AmpersandTarski/ampersand.git
+    git clone git@github.com:AmpersandTarski/prototype.git
+    git clone git@github.com:AmpersandTarski/ampersand-models.git
+    git clone git@github.com:AmpersandTarski/sentinel.git
+
+Create symbolic link to use ```.profile``` from sentinel repo:
+
+    ln -fs git/sentinel/scripts/.profile .profile
 
 #### Haskell
 
@@ -58,23 +72,6 @@ Ghc from apt-get haskell is not recent enough, so instead, follow http://www.has
     sudo /usr/local/haskell/ghc-7.8.3-x86_64/bin/activate-hs
     sudo rm -rf /home/sentinel/usr
     rm haskell-platform-2014.2.0.0-unknown-linux-x86_64.tar.gz
-
-Add these two lines to .profile:
-
-    # add cabal bin for ghc
-    PATH="$HOME/.cabal/bin/:$PATH"
-
-
-#### Git
-    git config --global user.name "Ampersand Sentinel"
-    git config --global user.email stef.joosten@ou.nl
-
-    mkdir ~/git
-    cd ~/git
-    git clone git@github.com:AmpersandTarski/ampersand.git
-    git clone git@github.com:AmpersandTarski/prototype.git
-    git clone git@github.com:AmpersandTarski/ampersand-models.git
-    git clone git@github.com:AmpersandTarski/sentinel.git
 
 #### Ampersand
 
