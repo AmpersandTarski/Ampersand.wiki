@@ -4,9 +4,8 @@
     Install Git for Windows:
     http://msysgit.github.io/
     Alles default, behalve:
-      1e scherm "gitBash here" aanvinken
-      Command line only from gitBash
-      Checkout as Windows cr/lf, commit unix lf
+      4e scherm "Windows Explorer integration" / "Simple context menu" / "Git Bash here" aanvinken
+      6e scherm "Use Git from the Windows Command Prompt"
     
     Install TortoiseGit:
     https://code.google.com/p/tortoisegit/wiki/Download
