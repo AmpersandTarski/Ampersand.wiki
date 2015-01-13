@@ -11,3 +11,4 @@
 * Install Ampersand _(shall we add this one?)_
 * [Install SSL certificate on sentinel.tarski](Install-SSL-certificate-on-sentinel.tarski)
 * [How to password-protect a Sentinel www directory](Password-protect-Sentinel-www-directory)
+* [Fix Windows Eclipse hslua problem](Fix-Windows-Eclipse-hslua-problem)
