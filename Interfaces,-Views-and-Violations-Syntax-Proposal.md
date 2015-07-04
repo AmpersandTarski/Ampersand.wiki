@@ -47,4 +47,5 @@ Discussion
 Add your 2 cents here (please state your name), and let's be careful to reference "Stef" as @stefjoosten.
 
 sjcjoosten: should we also discuss the Haskell data-type here? This can help understand the difficulties in implementation.
+
 sjcjoosten: I think the current consensus for Interface is great! (I put it there)
