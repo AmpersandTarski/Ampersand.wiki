@@ -21,13 +21,13 @@ generating business process software.''
 The [Open University of the Netherlands](www.ou.nl) hosted this conference at its location in Zwolle.
 
 ### Contributions
-* [Why Ampersand?](https://prezi.com/isufoqz_cchc/why-ampersand/) (prof.dr.ir. S. Joosten, Open Universiteit)
+* [Why Ampersand?](https://prezi.com/isufoqz_cchc/why-ampersand/) (by prof.dr.ir. S. Joosten, Open Universiteit)
  ''An overview of the Ampersand project.''
+* [Demo of an application generated with Ampersand](https://github.com/AmpersandTarski/ampersand/files/529/2015jun23_AmpersandConference_DemoApplicationGeneratedWithAmpersand_MichielStornebrink.pdf) (by M. Stornebrink MSc, TNO) [Ampersand source code](https://github.com/AmpersandTarski/ampersand/files/528/2015jun23_AmpersandConference_DemoApplicationAmpersandSourceCode_MichielStornebrink.pdf) ()
 *[]() ()
 *[]() ()
 *[]() ()
-*[]() ()
- '''[[media:2015jun23_AmpersandConference_DemoApplicationGeneratedWithAmpersand_MichielStornebrink.pdf|Demo of an application generated with Ampersand]]''' (M. Stornebrink MSc, TNO)
+ '''[[media:2015jun23_AmpersandConference_DemoApplicationGeneratedWithAmpersand_MichielStornebrink.pdf|]]'''
  ''[[media:2015jun23_AmpersandConference_DemoApplicationAmpersandSourceCode_MichielStornebrink.pdf|Demo application, its Ampersand source code]]''
 
  '''[[media:2015jun23_AmpersandConference_WhyAmpersandGeneratesFlexibleSystems_HanJoosten.pdf|Why Ampersand generates flexible systems]]''' (ir. H. Joosten, Ordina)
