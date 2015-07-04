@@ -24,9 +24,22 @@ An example syntax for INTERFACE:
         { "atom"   : I
         , : "Vul uw naam in"
         , <Empty size="3px">
-        , "postcode" : adres
+        , postcode : adres
             REF "PostcodeFinder"
         }
+
+What does all of this mean?
+
+- The "TO HTML" indicates that we will generate html templates and php code based on what's between <> tags. This is the default (but it is only allowed just after the INTERFACE statement)
+- The identifier "Main" contains the (optional) interface name. "Main" is used to refer to this interface (using REF, for the documentation, etcetera). When omitted, an ugly identifier is generated.
+- The <Zwolle ..> bit is specific to "TO HTML", but it is parsed as a keyword (in this case Zwolle) and a set of arguments (key-value pairs). When referring to an interface, the keywords must be identical. (Just like the types must match)
+- The : is to indicate that we will now write an expression here. The expression may be omitted when the : is omitted, in which case the default expression I will be used (for INTERFACE). The type-checker does require a type to be defined, so INTERFACES may require you to write an expression anyways.
+- The { .. } allows you to write a list of key value pairs with annotations (optional). As previously:
+  - An identifier "atom", which may be omitted
+  - A <Something ..> tag specific to "TO HTML" again. In this example, it is omitted
+  - The ": expression" part, which turns out to be equivalent to the default here.
+- The { .. } part may be replaced by a reference, as in "REF PostcodeFinder", which should be an INTERFACE with the name PostcodeFinder, the same "TO HTML" indication and a matching <> tag; when omitted, the tag of the target INTERFACE is used. When used in both the referring and the referred interface, the first word between <> bracets must match.
+- The expression may be replaced by a quoted identifier, like "Vul uw naam in", which is equivalent to a relation with any source and UserText target, which contains the single pair (..., "Vul uw naam in").
 
 Parser for INTERFACE (pseudocode):
 
