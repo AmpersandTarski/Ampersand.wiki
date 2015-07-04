@@ -10,7 +10,7 @@ The **purpose of the Ampersand User Hub** is help you
 ## Writing Ampersand Scripts
 
 In order to write Ampersand scripts, you should already
-* have a working [text editor](Text-Editors) (any one will do),
+* have a working text editor (any one will do),
 * know where to find the [Ampersand Syntax Reference](Ampersand-Syntax-Reference), and
 * know how to write Ampersand rules in relation algebra (learn this at the [Student Hub](Student-Hub)). 
 
