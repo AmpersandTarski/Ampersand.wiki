@@ -34,7 +34,7 @@ Parser for INTERFACE (pseudocode):
     >                       <*> optional defaultInterfaceType (Key "TO" *> interfaceType)
     >                       <*> interfaceBranch
     > interfaceType = Key "HTML" <|> Key "JAVA"
-    > interfaceBranch = BranchTriple <$> quotedIdentifier
+    > interfaceBranch = BranchTriple <$> option identifier
     >                                <*> option htmlLikeThing -- creates a "Maybe HtmlLikeThing"
     >                                <*> option (Key ":" *> expression)
     >                                <*> option (Key "{" *> interfaceList <* Key "}" <|> Key "REF" *> quotedIdentifier)
