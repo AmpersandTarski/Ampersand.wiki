@@ -2,8 +2,7 @@ Purpose for this page
 =====================
 
 This page corresponds to issue 113 https://github.com/AmpersandTarski/ampersand/issues/133
-This page is created to discuss what the new synax should look like.
-It should develop into a documentation page for the new syntax.
+This page is created to develop into a documentation page once the new syntax is implemented.
 
 Purpose of the new syntax
 -------------------------
@@ -12,7 +11,7 @@ So RULE, CONCEPT, and RELATION are out of scope for this discussion.
 VIOLATION, INTERFACE and VIEW are in scope.
 These are constructs that can be described in a BOX-like way.
 
-The new syntax should support several templating mechanisms, in order to allow HTML template generation, PHP generation, and even EXEC-ENGINE generation.
+The new syntax will support several templating mechanisms in a uniform way: HTML template generation, PHP generation, even EXEC-ENGINE call generation.
 
 Consensus
 =========
@@ -55,11 +54,27 @@ Parser for INTERFACE (pseudocode):
     >                                           )
     > htmlLikeThing = TAG <$> (Key "<" *> identifier) <*> (repeat keyValuePair))
     > interfaceList = Left <$> repeatWithSeperator (Key ",") interfaceBranch
-                          
+
+Violation
+---------
+For VIOLATION, we can use a lot of the same syntax.
+Note that a VIOLATION is always explicitly linked to a RULE, so "_src" and "_tgt" are typed (from "VIOLATION" to the specific type).
+
+    VIOLATION TO HTML { : "De naam '"
+                      , : _src, : "' moet uniek zijn, maar "
+                      , : _src;persoon~ - _tgt
+                      , : " en "
+                      , : _tgt
+                      , : " hebben dezelfde naam"
+                      }
 
 Discussion
 ==========
 
+sjcjoosten: any ideas on how to improve the VIOLATION such that we can get rid of the ":" characters?
+
 sjcjoosten: should we also discuss the Haskell data-type here? This can help understand the difficulties in implementation.
 
 sjcjoosten: I think the current consensus for Interface is great! (I put it there)
+
+sjcjoosten: should VIEW be synonymous to INTERFACE (maybe with different defaults), or should it be forbidden?
