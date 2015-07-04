@@ -18,6 +18,7 @@ Consensus
 =========
 An interface corresponds to a context. (The context that is currently in scope, or most recently mentioned.)
 An example syntax for INTERFACE:
+
     INTERFACE TO HTML
       "Main" <Zwolle for="Manager" whenMissing="Sorry, u bent geen manager"> : V[SESSION];role;'Manager';V[Roles*A]
         { "atom"   : I
@@ -26,7 +27,9 @@ An example syntax for INTERFACE:
         , "postcode" : adres
             REF "PostcodeFinder"
         }
+
 Parser for INTERFACE (pseudocode):
+
     > interface = Interface <$> Key "INTERFACE"
     >                       <*> optional defaultInterfaceType (Key "TO" *> interfaceType)
     >                       <*> interfaceBranch
