@@ -1,5 +1,5 @@
 
-On  Tuesday June 23rd, 2015, the Ampersand Conference was held at the [Open University of the Netherlands](www.ou.nl) at its location in Zwolle.
+On  Tuesday June 23rd, 2015, the Ampersand Conference was held at the [Open University of the Netherlands](www.ou.nl) at its location in Zwolle. This wiki-page represents the proceedings of this conference.
 
 
 # Inspire and aspire
