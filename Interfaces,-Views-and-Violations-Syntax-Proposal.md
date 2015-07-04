@@ -16,7 +16,32 @@ The new syntax should support several templating mechanisms, in order to allow H
 
 Consensus
 =========
+An interface corresponds to a context. (The context that is currently in scope, or most recently mentioned.)
+An example syntax for INTERFACE:
+    INTERFACE TO HTML
+      "Main" <Zwolle for="Manager" whenMissing="Sorry, u bent geen manager"> : V[SESSION];role;'Manager';V[Roles*A]
+        { "atom"   : I
+        , : "Vul uw naam in"
+        , <Empty size="3px">
+        , "postcode" : adres
+            REF "PostcodeFinder"
+        }
+Parser for INTERFACE (pseudocode):
+    > interface = Interface <$> Key "INTERFACE"
+    >                       <*> optional defaultInterfaceType (Key "TO" *> interfaceType)
+    >                       <*> interfaceBranch
+    > interfaceType = Key "HTML" <|> Key "JAVA"
+    > interfaceBranch = BranchTriple <$> quotedIdentifier
+    >                                <*> option htmlLikeThing -- creates a "Maybe htmlLikeThing"
+    >                                <*> option (Key ":" *> expression)
+    >                                <*> option (Key "{" *> interfaceList <* Key "}" <|> Key "REF" *> quotedIdentifier)
+    > htmlLikeThing = TAG <$> (Key "<" *> identifier) <*> (repeat keyValuePair))
+    > interfaceList = Left <$> repeatWithSeperator (Key ",") interfaceBranch
+                          
 
 Discussion
 ==========
 Add your 2 cents here (please state your name), and let's be careful to reference "Stef" as @stefjoosten.
+
+sjcjoosten: should we also discuss the Haskell data-type here? This can help understand the difficulties in implementation.
+sjcjoosten: I think the current consensus for Interface is great! (I put it there)
