@@ -40,7 +40,7 @@ What does all of this mean?
   - The ": expression" part, which turns out to be equivalent to the default here.
 - The { .. } part may be replaced by a reference, as in "REF PostcodeFinder", which should be an INTERFACE with the name PostcodeFinder, the same "TO HTML" indication and a matching <> tag; when omitted, the tag of the target INTERFACE is used. When used in both the referring and the referred interface, the first word between <> bracets must match.
 - The expression may be replaced by a quoted identifier, like "Vul uw naam in", which is equivalent to a relation with any source and UserText target, which contains the single pair (..., "Vul uw naam in").
-- Note the difference between writing `x :`, which means a field with label x and expression I, and writing `: x`, which means a field without explicit label and with expression x. When just writing `x`, it is interpreted as `: x`. So after a label, you should either write <> or : .
+- Note the difference between writing `x :`, which means a field with label x and expression I, and writing `: x`, which means a field without explicit label and with expression x. When just writing `x`, it is interpreted as `: x`. So after a label, you should either write <> or : . Because of this convention, the "Vul uw naam in" written above is interpreted as the expression (as indicated above).
 
 Parser for INTERFACE (pseudocode):
 
