@@ -74,6 +74,12 @@ Note that a VIOLATION is always explicitly linked to a RULE, so "_src" and "_tgt
                       , " hebben dezelfde naam"
                       }
 
+Side effects
+------------
+We cannot allow relation names (or any first identifier inside of an expressions) to be quoted, since we need to make the distinction between a text `"naam"`, and the relation `naam`.
+We propose to also forbid concept names to be quoted.
+Quoted labels are fine (the target environment i.e. HTML/Java may forbid this, or even require this - as UTF8 heavy environments might).
+
 Discussion
 ==========
 
