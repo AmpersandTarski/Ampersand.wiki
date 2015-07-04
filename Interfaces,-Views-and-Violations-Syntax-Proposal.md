@@ -37,7 +37,9 @@ Parser for INTERFACE (pseudocode):
     > interfaceBranch = BranchTriple <$> option identifier
     >                                <*> option htmlLikeThing -- creates a "Maybe HtmlLikeThing"
     >                                <*> option (Key ":" *> expression)
-    >                                <*> option (Key "{" *> interfaceList <* Key "}" <|> Key "REF" *> identifier)
+    >                                <*> option (   (Key "{" *> interfaceList <* Key "}")
+    >                                           <|> (Key "REF" *> (Right <$> identifier))
+    >                                           )
     > htmlLikeThing = TAG <$> (Key "<" *> identifier) <*> (repeat keyValuePair))
     > interfaceList = Left <$> repeatWithSeperator (Key ",") interfaceBranch
                           
