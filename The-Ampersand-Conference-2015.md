@@ -65,9 +65,3 @@ generating business process software.''
 * Mando van der Waarden (Ordina)
 * Lex Wedemeijer (OUNL)
 * Jaap van der Woude (TU Eindhoven)
-|-
-|}
-<br>
-Off-topic: [[Current_Research_at_OU| Current research at the Open University of the Netherlands]]
-
-If you are interested in learning Ampersand, please visit the [[Student_hub| student hub of this wiki]].
