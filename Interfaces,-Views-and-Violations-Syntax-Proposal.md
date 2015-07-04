@@ -71,7 +71,7 @@ Note that a VIOLATION is always explicitly linked to a RULE, so "_src" and "_tgt
 Discussion
 ==========
 
-sjcjoosten: any ideas on how to improve the VIOLATION such that we can get rid of the ":" characters?
+sjcjoosten: any ideas on how to improve the VIOLATION such that we can get rid of the ":" characters? The problem is that we cannot distinguish between an expression and an identifier. For instance, _tgt could be an identifier for the intended label here.
 
 sjcjoosten: should we also discuss the Haskell data-type here? This can help understand the difficulties in implementation.
 
