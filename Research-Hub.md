@@ -2,7 +2,7 @@ Research in Ampersand aims at formalizing the foundations of information systems
 
 In this hub, the project reports on scientific progress on this subject. For learning about Ampersand, we refer to the [[Student Hub]] or the [[User Hub]].
 * Publications
-* Conferences
-** [[Ampersand Conference 2015]]
+* Conferences 
+    * [[The Ampersand Conference 2015]]
 * Research plans
 * Researchers
