@@ -23,4 +23,4 @@ When we agree on a syntax, we can use this to generate adl files in the new synt
 Step 3: change parser
 ---------------------
 
-In this step, we will create the new parser in another branch `change-parser` which branches from `update-pretty-printer`. When done, this branch will merge with master.
+In this step, we will create the new parser in another branch `change-parser` which branches from `update-pretty-printer`. When done, this branch will merge with master. This step should be as quick as possible, so we need to be able to deny further changes to the syntax at this point.
