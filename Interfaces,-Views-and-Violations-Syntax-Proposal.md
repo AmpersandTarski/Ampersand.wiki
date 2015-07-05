@@ -20,12 +20,13 @@ An example syntax for INTERFACE:
 
     INTERFACE TO HTML
       "Main" <Zwolle for="Manager" whenMissing="Sorry, u bent geen manager"> V[SESSION];role;'Manager';V[Roles*A]
-        { "atom"   : I
+        BOX
+        [ "atom"   : I
         , "Vul uw naam in"
         , <Empty size="3px">
         , postcode : adres
             REF "PostcodeFinder"
-        }
+        ]
 
 What does all of this mean?
 
@@ -65,14 +66,15 @@ Violation
 For VIOLATION, we can use a lot of the same syntax.
 Note that a VIOLATION is always explicitly linked to a RULE, so "_src" and "_tgt" are typed (from "VIOLATION" to the specific type).
 
-    VIOLATION TO HTML { "De naam '"
-                      , _src
-                      , "' moet uniek zijn, maar "
-                      , _src;persoon~ - _tgt
-                      , " en "
-                      , _tgt
-                      , " hebben dezelfde naam"
-                      }
+    VIOLATION TO HTML BOX
+      [ "De naam '"
+      , _src
+      , "' moet uniek zijn, maar "
+      , _src;persoon~ - _tgt
+      , " en "
+      , _tgt
+      , " hebben dezelfde naam"
+      ]
 
 Side effects
 ------------
