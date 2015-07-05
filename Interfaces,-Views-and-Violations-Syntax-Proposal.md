@@ -51,10 +51,10 @@ Parser for INTERFACE (pseudocode):
     > interfaceType = Key "HTML" <|> Key "JAVA"
     > interfaceBranch = BranchTriple <$> option (try annotatedKey)
     >                                <*> option expression
-    >                                <*> option (   (Key "{" *> interfaceList <* Key "}")
+    >                                <*> option (   (Key "BOX" *> Key "[" *> interfaceList <* Key "]")
     >                                           <|> (Key "REF" *> (Right <$> identifier))
     >                                           )
-    > htmlLikeThing = TAG <$> (Key "<" *> identifier) <*> (repeat keyValuePair))
+    > htmlLikeThing = TAG <$> (Key "<" *> identifier) <*> (repeat keyValuePair)
     > annotatedKey = Key <$> option identifier
     >                    <*> (   (Just <$> htmlLikeThing)
     >                        <|> (const Nothing <$> Key ":")
