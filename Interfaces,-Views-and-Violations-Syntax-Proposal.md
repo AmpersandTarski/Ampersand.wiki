@@ -24,29 +24,29 @@ One context (called the 'right context') is always defined by an Ampersand model
 An example syntax for INTERFACE:
 
     INTERFACE TO HTML
-      "Main" <Zwolle for="Manager" whenMissing="Sorry, u bent geen manager"> V[SESSION];role;'Manager';V[Roles*A]
+      "Main" <Zwolle for="Manager" whenMissing="Sorry, you are not a manager"> : V[SESSION];role;'Manager';V[Roles*A]
         BOX
         [ "atom"   : I
-        , "Vul uw naam in"
+        , "Enter your name"
         , <Empty size="3px">
-        , postcode : adres
+        , postcode : address
             REF "PostcodeFinder"
         ]
 
 What does all of this mean?
 
-- The "TO HTML" indicates that we will generate html templates and php code based on what's between <> tags. This is the default (but it is only allowed just after the INTERFACE statement)
-- The identifier "Main" contains the (optional) interface name. "Main" is used to refer to this interface (using REF, for the documentation, etcetera). When omitted, an ugly identifier is generated.
-- The <Zwolle ..> bit is specific to "TO HTML", but it is parsed as a keyword (in this case Zwolle) and a set of arguments (key-value pairs). When referring to an interface, the keywords must be identical. (Just like the types must match)
-- Next is an optional : character. This character is required when an identifier is given, but a <>-tag is omitted.
-- Next is an expression. When omitted, it can be interpreted as the expression 'I'. The type-checker does require a type to be defined, so INTERFACES may require you to write an expression anyways.
-- The { .. } allows you to write a list of key value pairs with annotations (optional). As previously:
-  - An identifier "atom", which may be omitted
-  - A <Something ..> tag specific to "TO HTML" again. In this example, it is omitted
+- The (optional, default) "TO HTML" phrase (must be right behind the INTERFACE statement) indicates that the left side context user will expect HTML. When specified (or defaulted to), html templates and php code will be generated based on the specifications that follow later on between the <> tags. In the future, other phrases may be supported, such as "TO JAVA".
+- The (optional) identifier "Main" identifies the interface. When specified, the interface can be referred to (from within Ampersand scripts) using this identifier, e.g. in REF statements. When omitted, a (rather unreadable) identifier will be generated for use within prototoypes.
+- The <Zwolle ..> bit is specific to "TO HTML", but it is parsed as a keyword (in this case Zwolle) and a set of arguments (key-value pairs). When referring to an interface, the keywords must be identical {Bas: Wat bedoel je hiermee?}. (Just like the types must match). 
+- Next is an (optional) :-character. This character is required when an identifier is given, and a <>-tag is omitted.
+- Next is an (optional) expression. When omitted, it defaults to the expression 'I'. However, since the type-checker (that is called after the syntax is parsed) requires a type to be defined, the way to fix such a type-checking error would be to write the expression explicitly.
+- The { .. } allows you to write a list of key value pairs with (optional) annotations. As previously:
+  - An (optional) identifier "atom",
+  - An (optional) <Something ..> tag specific to "TO HTML" again (omitted in this example)
   - The ": expression" part, which turns out to be equivalent to the default here.
-- The { .. } part may be replaced by a reference, as in "REF PostcodeFinder", which should be an INTERFACE with the name PostcodeFinder, the same "TO HTML" indication and a matching <> tag; when omitted, the tag of the target INTERFACE is used. When used in both the referring and the referred interface, the first word between <> bracets must match.
-- The expression may be replaced by a quoted identifier, like "Vul uw naam in", which is equivalent to a relation with any source and UserText target, which contains the single pair (..., "Vul uw naam in").
-- Note the difference between writing `x :`, which means a field with label x and expression I, and writing `: x`, which means a field without explicit label and with expression x. When just writing `x`, it is interpreted as `: x`. So after a label, you should either write <> or : . Because of this convention, the "Vul uw naam in" written above is interpreted as the expression (as indicated above).
+- The { .. } part may be replaced by a reference, as in "REF PostcodeFinder", which should be an INTERFACE with the name PostcodeFinder, the same "TO HTML" indication and a matching <> tag; when omitted, the tag of the target INTERFACE is used. When used in both the referring and the referred interface, the first word between <> brackets must match.
+- The expression may be replaced by a quoted identifier, like "Enter your name", which is equivalent to a relation with any source and UserText target, which contains the single pair (..., "Enter your name").
+- Note the difference between writing `x :`, which means a field with label x and expression I, and writing `: x`, which means a field without explicit label and with expression x. When just writing `x`, it is interpreted as `: x`. So after a label, you should either write <> or : . Because of this convention, the "Enter your name" written above is interpreted as the expression (as indicated above).
 
 Parser for INTERFACE (pseudocode):
 
