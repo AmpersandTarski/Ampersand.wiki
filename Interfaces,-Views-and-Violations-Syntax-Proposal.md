@@ -16,7 +16,9 @@ The new syntax will support several templating mechanisms in a uniform way: HTML
 
 Consensus
 =========
-An interface can be seen as a communications channel between two contexts. One context (called the 'right context') is always defined by an Ampersand model. This context is the 'anchor point' or frame of reference of the Ampersand modeler. The other context (called the 'left context') is usually not defined by an Ampersand model. It is the 'model of the world' as used by a user or some other system. It may help to perceive such a model as if it were an Ampersand model.
+An interface can be seen as a communications channel between two contexts.
+![Insert image: "Context diagram for Interfaces"](https://github.com/AmpersandTarski/ampersand/wiki/Interfaces%2C-Views-and-Violations-Syntax-Proposal/_edit)
+One context (called the 'right context') is always defined by an Ampersand model. This context is the 'anchor point' or frame of reference of the Ampersand modeler. The other context (called the 'left context') is usually not defined by an Ampersand model. It is the 'model of the world' as used by a user or some other system. It may help to perceive such a model as if it were an Ampersand model.
 An example syntax for INTERFACE:
 
     INTERFACE TO HTML
