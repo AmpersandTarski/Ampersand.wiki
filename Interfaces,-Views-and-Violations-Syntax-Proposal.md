@@ -3,15 +3,16 @@ Purpose for this page
 
 This page corresponds to issue 113 https://github.com/AmpersandTarski/ampersand/issues/133
 This page is created to develop into a documentation page once the new syntax is implemented.
+We do not aim to discuss all of Ampersand's syntax, just the part intended for (user) interfaces.
+This means that terms such as VIOLATION, INTERFACE and VIEW are in scope.
+Outside the scope of this discussion are relation algebra syntax (expressions) and syntax related to the formal model (e.g. RULE, CONCEPT, RELATION, CONTEXT).
+The grey area is syntax related to documentation and functional specs (e.g. PURPOSE, PRAGMA, MEANING etc.), which may come to benefit from the constructs we are developing on this page. For now though, they are not in scope.
 
 Purpose of the new syntax
 -------------------------
-We do not aim to replace all of Ampersand's syntax, just the part intended for user interfaces.
-So RULE, CONCEPT, and RELATION are out of scope for this discussion.
-VIOLATION, INTERFACE and VIEW are in scope.
-These are constructs that can be described in a BOX-like way.
+The proposed syntax intends to facilitate the generic specification of interfaces for creating, representing, updating and deleting data (chunks) as specified by an Ampersand model. Such interfaces link an Ampersand-defined data store (context) to another data store, which may be either operated by a human (user interfaces) or a machine (machine interfaces).
 
-The new syntax will support several templating mechanisms in a uniform way: HTML template generation, PHP generation, even EXEC-ENGINE call generation.
+The new syntax will support several templating mechanisms in a uniform way: HTML template generation, PHP generation, even ExecEngine call generation. The new syntax should allow for the 'straightforward' extension with other templating mechanisms (e.g. for Java, or existing rule engines).
 
 Consensus
 =========
