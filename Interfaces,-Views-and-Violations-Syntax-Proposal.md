@@ -72,13 +72,13 @@ For VIOLATION, we can use a lot of the same syntax.
 Note that a VIOLATION is always explicitly linked to a RULE, so "_src" and "_tgt" are typed (from "VIOLATION" to the specific type).
 
     VIOLATION TO HTML BOX
-      [ "De naam '"
+      [ "The name '"
       , _src
-      , "' moet uniek zijn, maar "
+      , "' must be unique, but "
       , _src;persoon~ - _tgt
-      , " en "
+      , " and "
       , _tgt
-      , " hebben dezelfde naam"
+      , " have the same name."
       ]
 
 Side effects
@@ -94,6 +94,8 @@ sjcjoosten: any ideas on how to improve the VIOLATION such that we can get rid o
 
 sjcjoosten: should we also discuss the Haskell data-type here? This can help understand the difficulties in implementation.
 
-sjcjoosten: I think the current consensus for Interface is great! (I put it there)
+sjcjoosten: I think the current consensus for Interface is great! (I put it there) RJ: me too! (I agreed)
 
 sjcjoosten: should VIEW be synonymous to INTERFACE (maybe with different defaults), or should it be forbidden?
+
+RJ: Apart from VIOLATION and INTERFACE, I imagine we could also have MEANING and PRAGMA use this syntax (as both have two concepts/atoms), and we might want PURPOSE to apply the BOX-syntax or INTERFACE syntax, depending on whether it documents a concept, or a relation/rule). We would, however, need to think about the purposes for which all this interfacing stuff needs to be generated, and perhaps a more transparent specification of such intentions may be necessary.  
