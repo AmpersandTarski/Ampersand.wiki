@@ -1,15 +1,13 @@
 Purpose for this page
-=====================
+---------------------
 
-This page corresponds to issue 113 https://github.com/AmpersandTarski/ampersand/issues/133
-This page is created to develop into a documentation page once the new syntax is implemented.
-We do not aim to discuss all of Ampersand's syntax, just the part intended for (user) interfaces.
-This means that terms such as VIOLATION, INTERFACE and VIEW are in scope.
-Outside the scope of this discussion are relation algebra syntax (expressions) and syntax related to the formal model (e.g. RULE, CONCEPT, RELATION, CONTEXT).
-The grey area is syntax related to documentation and functional specs (e.g. PURPOSE, PRAGMA, MEANING etc.), which may come to benefit from the constructs we are developing on this page. For now though, they are not in scope.
+As a discussion page for [issue 113](https://github.com/AmpersandTarski/ampersand/issues/133), the ultimate goal is to evolve into a documentation page for Ampersand syntax that facilitates interfacing in a general way.
+Thus, terms such as VIOLATION, INTERFACE and VIEW are in scope, whereas terms such as RULE, CONCEPT, RELATION, are not. There may be a grey area including terms such as PURPOSE, PRAGMA, MEANING, which can be viewed as specifying an interface (such as an fspec) for users in the role of designers and implementers. We'll see how the discussion goes in that respect.
+
+----------
 
 Purpose of the new syntax
--------------------------
+=========================
 The proposed syntax intends to facilitate the generic specification of interfaces for creating, representing, updating and deleting data (chunks) as specified by an Ampersand model. Such interfaces link an Ampersand-defined data store (context) to another data store, which may be either operated by a human (user interfaces) or a machine (machine interfaces).
 
 The new syntax will support several templating mechanisms in a uniform way: HTML template generation, PHP generation, even ExecEngine call generation. The new syntax should allow for the 'straightforward' extension with other templating mechanisms (e.g. for Java, or existing rule engines).
@@ -18,7 +16,7 @@ Consensus
 =========
 An interface can be seen as a communications channel between two contexts.
 
-![Context diagram for Interfaces](https://github.com/RieksJ/wiki-materials/blob/master/RieksJ/images/Context%20diagram%20for%20Interfaces.png)
+![Context diagram for Interfaces](https://github.com/AmpersandTarski/wikiMaterials/blob/master/RieksJ/images/Context%20diagram%20for%20Interfaces.png)
 
 One context (called the 'right context') is always defined by an Ampersand model. This context is the 'anchor point' or frame of reference of the Ampersand modeler. The other context (called the 'left context') is usually not defined by an Ampersand model. It is the 'model of the world' as used by a user or some other system. It may help to perceive such a model as if it were an Ampersand model.
 An example syntax for INTERFACE:
