@@ -28,7 +28,7 @@ The following scriptlet shows only the rules, and assigns them to the role 'Barb
      MEANING "An entity that has an uncolored parent, cannot have a color."
      VIOLATION (TXT "The color of entity ", SRC I, " must be erased.")
 
-Maintenance of this rule can also be assigned to the ExecEngine service. This service is capable of doing simple things in the database, such as create and delete atoms, and inserting (updating) and deleting pairs (of atoms). In this example, the first rule can be maintained by inserting or updating a par, and the second by deleting a pair, as follows:
+Maintenance of this rule can also be assigned to the [ExecEngine service](The ExecEngine Service). This is a rather generic service that is capable of doing simple things in the database, such as create and delete atoms, and inserting (updating) and deleting pairs (of atoms). The ExecEngine service can be used to maintain both rules of the example in an automated fashion, as follows:
 
      ROLE ExecEngine MAINTAINS "Coloring entities"
      RULE "Coloring entities": hasParent;hasColor |- hasColor
@@ -40,9 +40,5 @@ Maintenance of this rule can also be assigned to the ExecEngine service. This se
      MEANING "An entity that has an uncolored parent, cannot have a color."
      VIOLATION (TXT "{EX} DelPair;hasColor;Entity;", SRC I, TXT ";Color;", SRC hasColor)
 
-
+The tasks that a service (or role) must do is thus basically defined by the set of rules that it has been assigned to maintain.
 ***
-## Further reading
-* How to use the [ExecEngine service](The ExecEngine Service)
-* (to be done)
-
