@@ -10,13 +10,13 @@ Consider the following scriptlet. It knows of entities that can have a color, an
      hasColor  :: Entity * Color  [UNI]       MEANING "An entity may have a color"
      hasParent :: Entity * Entity [UNI,ASY]   MEANING "An entity may have a parent"
 
-     RULE "Coloring entities": hasParent;hasColor |- hasColor
+     RULE "Colored entities": hasParent;hasColor |- hasColor
      MEANING "An entity that has a parent, must have the same color as the parent."
 
-     RULE "Erasing the color of entities": hasParent;(I-(hasColor;hasColor~)) |- -(hasColor;hasColor~)
+     RULE "Uncolored entities": hasParent;(I-(hasColor;hasColor~)) |- -(hasColor;hasColor~)
      MEANING "An entity that has an uncolored parent, cannot have a color."
 
-The following scriptlet shows only the rules, and assigns them to the role 'Barber'. The working instruction for maintaining the rule is specified by the `VIOLATION` statement. These working instructions will show in the prototype as work to be done when the role 'Barber' is active.
+The following scriptlet shows only the rules, and assigns them to the role 'Barber'. The working instruction for maintaining the rule is specified by the [`VIOLATION` statement](`VIOLATION` statement syntax). These working instructions will show in the prototype as work to be done when the role 'Barber' is active.
 
      ROLE Barber MAINTAINS "Coloring entities"
      RULE "Coloring entities": hasParent;hasColor |- hasColor
@@ -28,15 +28,15 @@ The following scriptlet shows only the rules, and assigns them to the role 'Barb
      MEANING "An entity that has an uncolored parent, cannot have a color."
      VIOLATION (TXT "The color of entity ", SRC I, " must be erased.")
 
-Maintenance of this rule can also be assigned to the [ExecEngine service](The ExecEngine Service). This is a rather generic service that is capable of doing simple things in the database, such as create and delete atoms, and inserting (updating) and deleting pairs (of atoms). The ExecEngine service can be used to maintain both rules of the example in an automated fashion, as follows:
+Maintenance of this rule can also be assigned to the [ExecEngine service](The ExecEngine Service). This is a rather generic service that is capable of doing simple things in the database, such as create and delete atoms, and inserting (updating) and deleting pairs (of atoms). The [ExecEngine syntax](The ExecEngine Syntax) defines what the service can and cannot do. The ExecEngine service can be used to maintain both rules of the example in an automated fashion, as follows:
 
-     SERVICE ExecEngine MAINTAINS "Coloring entities"
-     RULE "Coloring entities": hasParent;hasColor |- hasColor
+     SERVICE ExecEngine MAINTAINS "Automated entity coloring"
+     RULE "Automated entity coloring": hasParent;hasColor |- hasColor
      MEANING "An entity that has a parent, must have the same color as the parent."
      VIOLATION (TXT "{EX} InsPair;hasColor;Entity;", SRC I, TXT ";Color;", TGT I)
 
-     SERVICE ExecEngine MAINTAINS "Erasing the color of entities"
-     RULE "Erasing the color of entities": hasParent;(I-(hasColor;hasColor~)) |- -(hasColor;hasColor~)
+     SERVICE ExecEngine MAINTAINS "Automated color erasure"
+     RULE "Automated color erasure": hasParent;(I-(hasColor;hasColor~)) |- -(hasColor;hasColor~)
      MEANING "An entity that has an uncolored parent, cannot have a color."
      VIOLATION (TXT "{EX} DelPair;hasColor;Entity;", SRC I, TXT ";Color;", SRC hasColor)
 
