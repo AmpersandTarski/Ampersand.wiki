@@ -1,6 +1,3 @@
-#The ExecEngine Service
-
-***
 The purpose of the ExecEngine is to maintain (selected) ampersand rules in (running) prototypes. This means that whenever a violation of such a rule is presented to the ExecEngine, it will execute some instructions that supposedly help to resolve the violation. The set of instructions that is being executed depend on the rule that is violated.
 
 Example: Consider the following scriptlet, in which there is a rule that is to be maintained by a human actor:
