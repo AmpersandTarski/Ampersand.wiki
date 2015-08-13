@@ -15,6 +15,7 @@
     http://www.sourcetreeapp.com
       No global ignore, verder alles default
       Bij Add an account, selecteer GitHub en vul inloggegevens in
+    (Omdat Ampersand met grote repositories werkt, is Sourcetree supertraag op Windows. De wat oudere versie http://downloads.atlassian.com/software/sourcetree/windows/SourceTreeSetup_1.5.2.exe heeft daar geen last van. Download deze versie voor een merkbaar snellere beleving.)
       
     Install KDiff3:
     http://sourceforge.net/projects/kdiff3/files/kdiff3/
