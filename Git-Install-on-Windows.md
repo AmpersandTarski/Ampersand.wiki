@@ -19,7 +19,12 @@
      De wat oudere versie
      http://downloads.atlassian.com/software/sourcetree/windows/SourceTreeSetup_1.5.2.exe
      heeft daar geen last van. Download deze versie voor een merkbaar snellere beleving.)
-      
+    (Git kan ook wat versnelling leveren, naar het schijnt:
+     >     git config --global core.preloadindex true
+     >     git config --global core.fscache true
+     >     git config --global gc.auto 256
+     maar ik heb geen idee waarom...)
+
     Install KDiff3:
     http://sourceforge.net/projects/kdiff3/files/kdiff3/
     To select KDiff3 in SourceTree, go to SourceTree / Tools / Options / Diff and select KDiff3 for External Diff Tool and Merge Tool.
