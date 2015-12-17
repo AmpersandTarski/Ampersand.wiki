@@ -1,1 +1,1 @@
-Welcome to the ampersand wiki!
+PLEASE DO NOT USE THE WIKI! (If there is anything you want to document, do it in one of the books!) (Ask Han when in doubt)
