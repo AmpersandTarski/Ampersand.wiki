@@ -11,7 +11,8 @@ Ampersand is a domain specific language for desiging information systems. It com
 If you've read this far, great! You might want to attend the 10.00 talk too!
 
 ## Presentation slides
-* [Productie application with Ampersand](files/20180209_Ampersanddag_Production-application-with-Ampersand.pdf "Productie application with Ampersand PDF")
+* [Production application with Ampersand](files/20180209_Ampersanddag_Production-application-with-Ampersand.pdf "Productie application with Ampersand PDF") by Michiel Stornebrink (see below)
+* ..
 
 ## Program Ampersanddag, February 9th, Ravelijn 2503
 <table width="100%">
