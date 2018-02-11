@@ -117,7 +117,7 @@ If you've read this far, great! You might want to attend the 10.00 talk too!
         </tr>
         <tr>
             <td>16:10 - 16:50</td>
-            <td>Michiel Stornebrink</td>
+            <td><a href="https://github.com/Michiel-s" target="_blank">Michiel Stornebrink</a></td>
             <td>Lessons learned from an Ampersand application in production</td>
         </tr>
         <tr class="summary">
