@@ -3,6 +3,7 @@ Research in Ampersand aims at formalizing the foundations of information systems
 In this wiki, the project reports on scientific progress on this subject. For learning about Ampersand, we refer to the documentation.
 * Publications
 * Conferences 
-    * [[The Ampersand Conference 2015]]
+  * [[Ampersand Conference 2018]]
+  * [[The Ampersand Conference 2015]]
 * Research plans
 * Researchers
