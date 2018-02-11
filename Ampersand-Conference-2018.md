@@ -10,6 +10,9 @@ Since the registration deadline has passed, please send an email to: ampersandda
 Ampersand is a domain specific language for desiging information systems. It comes with a methodology and a compiler to generate the necessary documentation needed for building the information systems. As the documentation suffices to build the system, the tool can fully automatically generate a prototype information system based on your design. You can use the generated prototype to convince yourself or your stakeholders that the system specified is the intended system. In addition, while specifying the system, you are asked to keep the formal (mathematical) specifications next to the business rules they describe, to make sure the design can be validated in the language of your stakeholders.
 If you've read this far, great! You might want to attend the 10.00 talk too!
 
+## Presentation slides
+
+
 ## Program Ampersanddag, February 9th, Ravelijn 2503
 <table width="100%">
     <tbody>
