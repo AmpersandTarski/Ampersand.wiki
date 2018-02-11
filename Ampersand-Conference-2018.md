@@ -11,7 +11,7 @@ Ampersand is a domain specific language for desiging information systems. It com
 If you've read this far, great! You might want to attend the 10.00 talk too!
 
 ## Presentation slides
-
+* [Productie application with Ampersand](files/20180209_Ampersanddag_Production-application-with-Ampersand.pdf "Productie application with Ampersand PDF")
 
 ## Program Ampersanddag, February 9th, Ravelijn 2503
 <table width="100%">
@@ -121,7 +121,10 @@ If you've read this far, great! You might want to attend the 10.00 talk too!
         <tr>
             <td>16:10 - 16:50</td>
             <td><a href="https://github.com/Michiel-s" target="_blank">Michiel Stornebrink</a></td>
-            <td>Lessons learned from an Ampersand application in production</td>
+            <td>
+                <span>Lessons learned from an Ampersand application in production</span><br/>
+                <a href="files/20180209_Ampersanddag_Production-application-with-Ampersand.pdf" target="_blank">Presentation slides</a>
+            </td>
         </tr>
         <tr class="summary">
             <td colspan="3">At TNO, Michiel Stornebrink and his team developed a web application for standardizing, sharing and maintaining
